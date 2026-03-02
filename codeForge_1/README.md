@@ -1,73 +1,94 @@
-# Welcome to your Lovable project
+# CodeForge-LLM Web Authoring & Learning System
 
-## Project info
+## Description
+CodeForge-LLM is a modern web-based authoring and learning system designed to simplify the process of creating, managing, and learning from web-based projects. It leverages cutting-edge technologies to provide an intuitive and efficient user experience.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Features
+- **Landing Page Components**: Pre-designed sections like Hero, Features, How It Works, and more.
+- **Dashboard**: A user-friendly dashboard for managing projects.
+- **UI Components**: A library of reusable components such as buttons, forms, tables, and more.
+- **Resume Builder**: A tool to create professional resumes.
+- **Authentication**: Signup and login pages for user management.
+- **Responsive Design**: Optimized for mobile and desktop devices.
 
-## How can I edit this code?
+## Technologies Used
+- **Frontend**: React, TypeScript, TailwindCSS
+- **Build Tool**: Vite
+- **Testing**: Vitest
+- **Linting**: ESLint
 
-There are several ways of editing your application.
+## Project Structure
+```
+codeForge_1/
+├── public/                # Static assets
+├── src/                   # Source code
+│   ├── components/        # Reusable components
+│   ├── hooks/             # Custom hooks
+│   ├── lib/               # Utility functions
+│   ├── pages/             # Application pages
+│   └── test/              # Test files
+├── package.json           # Project metadata and dependencies
+├── vite.config.ts         # Vite configuration
+└── README.md              # Project documentation
+```
 
-**Use Lovable**
+## Getting Started
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+### Prerequisites
+- Node.js (v16 or higher)
+- npm or yarn
 
-Changes made via Lovable will be committed automatically to this repo.
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/devanshiii11/CodeForge-LLM.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd CodeForge-LLM
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+### Running the Project
+To start the development server:
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+### Building for Production
+To build the project for production:
+```bash
+npm run build
+```
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### Running Tests
+To run tests:
+```bash
+npm run test
+```
 
-**Use GitHub Codespaces**
+## Contributing
+Contributions are welcome! Please follow these steps:
+1. Fork the repository.
+2. Create a new branch for your feature:
+   ```bash
+   git checkout -b feature-name
+   ```
+3. Commit your changes:
+   ```bash
+   git commit -m "Add new feature"
+   ```
+4. Push to your branch:
+   ```bash
+   git push origin feature-name
+   ```
+5. Open a pull request.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## License
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## Contact
+For any inquiries, please contact the repository owner at [GitHub](https://github.com/devanshiii11).
